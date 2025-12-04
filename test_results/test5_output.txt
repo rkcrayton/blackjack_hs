@@ -1,0 +1,18 @@
+Welcome to Blackjack!
+Enter a seed (any integer):
+
+Dealer shows: Ace
+Your hand: Six, Eight (value: 14)
+Hit or Stand? (h/s)
+You drew: Jack
+Your final hand: Jack, Six, Eight (value: 24)
+Bust! Dealer wins.
+
+Score - Player: 0 | Dealer: 1 | Ties: 0
+
+Play again? (y/n)
+Please enter 'y' or 'n'
+Play again? (y/n)
+
+Final Score - Player: 0 | Dealer: 1 | Ties: 0
+Thanks for playing!

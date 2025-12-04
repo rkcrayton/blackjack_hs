@@ -1,0 +1,50 @@
+Welcome to Blackjack!
+Enter a seed (any integer):
+
+Dealer shows: Seven
+Your hand: Jack, Two (value: 12)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Seven, Ace (value: 18)
+Your hand: Jack, Two (value: 12)
+
+Dealer wins.
+
+Score - Player: 0 | Dealer: 1 | Ties: 0
+
+Play again? (y/n)
+
+Dealer shows: Five
+Your hand: King, Nine (value: 19)
+Hit or Stand? (h/s)
+You drew: Two
+Your hand: Two, King, Nine (value: 21)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Nine, Five, Eight (value: 22)
+Your hand: Two, King, Nine (value: 21)
+
+You win!
+
+Score - Player: 1 | Dealer: 1 | Ties: 0
+
+Play again? (y/n)
+
+Dealer shows: Three
+Your hand: Four, Seven (value: 11)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Ten, Three, Queen (value: 23)
+Your hand: Four, Seven (value: 11)
+
+You win!
+
+Score - Player: 2 | Dealer: 1 | Ties: 0
+
+Play again? (y/n)
+
+Final Score - Player: 2 | Dealer: 1 | Ties: 0
+Thanks for playing!

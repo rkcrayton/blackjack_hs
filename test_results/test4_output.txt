@@ -1,0 +1,21 @@
+Welcome to Blackjack!
+Enter a seed (any integer):
+
+Dealer shows: Three
+Your hand: Ten, Queen (value: 20)
+Hit or Stand? (h/s)
+Please enter 'h' or 's'
+Your hand: Ten, Queen (value: 20)
+Hit or Stand? (h/s)
+You drew: Seven
+Your final hand: Seven, Ten, Queen (value: 27)
+Bust! Dealer wins.
+
+Score - Player: 0 | Dealer: 1 | Ties: 0
+
+Play again? (y/n)
+Please enter 'y' or 'n'
+Play again? (y/n)
+
+Final Score - Player: 0 | Dealer: 1 | Ties: 0
+Thanks for playing!

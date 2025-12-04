@@ -1,0 +1,76 @@
+Welcome to Blackjack!
+Enter a seed (any integer):
+
+Dealer shows: Two
+Your hand: Five, King (value: 15)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Queen, Two, Five (value: 17)
+Your hand: Five, King (value: 15)
+
+Dealer wins.
+
+Score - Player: 0 | Dealer: 1 | Ties: 0
+
+Play again? (y/n)
+
+Dealer shows: Three
+Your hand: Queen, Jack (value: 20)
+Hit or Stand? (h/s)
+You drew: King
+Your final hand: King, Queen, Jack (value: 30)
+Bust! Dealer wins.
+
+Score - Player: 0 | Dealer: 2 | Ties: 0
+
+Play again? (y/n)
+Please enter 'y' or 'n'
+Play again? (y/n)
+
+Dealer shows: Seven
+Your hand: Eight, Six (value: 14)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Seven, Jack (value: 17)
+Your hand: Eight, Six (value: 14)
+
+Dealer wins.
+
+Score - Player: 0 | Dealer: 3 | Ties: 0
+
+Play again? (y/n)
+
+Dealer shows: Two
+Your hand: Three, Five (value: 8)
+Hit or Stand? (h/s)
+You drew: Eight
+Your hand: Eight, Three, Five (value: 16)
+Hit or Stand? (h/s)
+You drew: Six
+Your final hand: Six, Eight, Three, Five (value: 22)
+Bust! Dealer wins.
+
+Score - Player: 0 | Dealer: 4 | Ties: 0
+
+Play again? (y/n)
+Please enter 'y' or 'n'
+Play again? (y/n)
+
+Dealer shows: Queen
+Your hand: Ten, Nine (value: 19)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Eight, Queen, Five (value: 23)
+Your hand: Ten, Nine (value: 19)
+
+You win!
+
+Score - Player: 1 | Dealer: 4 | Ties: 0
+
+Play again? (y/n)
+
+Final Score - Player: 1 | Dealer: 4 | Ties: 0
+Thanks for playing!

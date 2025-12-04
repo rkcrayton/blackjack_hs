@@ -1,0 +1,19 @@
+Welcome to Blackjack!
+Enter a seed (any integer):
+
+Dealer shows: Six
+Your hand: Ten, Eight (value: 18)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Ten, Six, Ten (value: 26)
+Your hand: Ten, Eight (value: 18)
+
+You win!
+
+Score - Player: 1 | Dealer: 0 | Ties: 0
+
+Play again? (y/n)
+
+Final Score - Player: 1 | Dealer: 0 | Ties: 0
+Thanks for playing!

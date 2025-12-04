@@ -1,0 +1,2812 @@
+Welcome to Blackjack!
+Enter a seed (any integer):
+
+Dealer shows: Queen
+Your hand: Three, Queen (value: 13)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Eight, Queen, Three (value: 21)
+Your hand: Three, Queen (value: 13)
+
+Dealer wins.
+
+Score - Player: 0 | Dealer: 1 | Ties: 0
+
+Play again? (y/n)
+
+Dealer shows: Eight
+Your hand: Six, King (value: 16)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Seven, Eight, Five (value: 20)
+Your hand: Six, King (value: 16)
+
+Dealer wins.
+
+Score - Player: 0 | Dealer: 2 | Ties: 0
+
+Play again? (y/n)
+
+Dealer shows: Jack
+Your hand: Two, Nine (value: 11)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Jack, Queen (value: 20)
+Your hand: Two, Nine (value: 11)
+
+Dealer wins.
+
+Score - Player: 0 | Dealer: 3 | Ties: 0
+
+Play again? (y/n)
+
+Dealer shows: Five
+Your hand: Five, Jack (value: 15)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Ten, Five, Seven (value: 22)
+Your hand: Five, Jack (value: 15)
+
+You win!
+
+Score - Player: 1 | Dealer: 3 | Ties: 0
+
+Play again? (y/n)
+
+Dealer shows: Ace
+Your hand: Eight, Three (value: 11)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Ace, Six (value: 17)
+Your hand: Eight, Three (value: 11)
+
+Dealer wins.
+
+Score - Player: 1 | Dealer: 4 | Ties: 0
+
+Play again? (y/n)
+
+Dealer shows: Two
+Your hand: Four, Queen (value: 14)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Six, Queen, Two, Ace (value: 19)
+Your hand: Four, Queen (value: 14)
+
+Dealer wins.
+
+Score - Player: 1 | Dealer: 5 | Ties: 0
+
+Play again? (y/n)
+
+Dealer shows: Queen
+Your hand: Seven, Jack (value: 17)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Queen, Ace (value: 21)
+Your hand: Seven, Jack (value: 17)
+
+Dealer wins.
+
+Score - Player: 1 | Dealer: 6 | Ties: 0
+
+Play again? (y/n)
+
+Dealer shows: Seven
+Your hand: Queen, King (value: 20)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Eight, Seven, Two (value: 17)
+Your hand: Queen, King (value: 20)
+
+You win!
+
+Score - Player: 2 | Dealer: 6 | Ties: 0
+
+Play again? (y/n)
+
+Dealer shows: Jack
+Your hand: Queen, Seven (value: 17)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Seven, Jack, Six (value: 23)
+Your hand: Queen, Seven (value: 17)
+
+You win!
+
+Score - Player: 3 | Dealer: 6 | Ties: 0
+
+Play again? (y/n)
+
+Dealer shows: Six
+Your hand: Ten, Ace (value: 21)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Six, Ace (value: 17)
+Your hand: Ten, Ace (value: 21)
+
+You win!
+
+Score - Player: 4 | Dealer: 6 | Ties: 0
+
+Play again? (y/n)
+
+Dealer shows: Seven
+Your hand: Five, Six (value: 11)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: King, Three, Seven, Two (value: 22)
+Your hand: Five, Six (value: 11)
+
+You win!
+
+Score - Player: 5 | Dealer: 6 | Ties: 0
+
+Play again? (y/n)
+
+Dealer shows: Ace
+Your hand: Three, Six (value: 9)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Five, Ace, Four (value: 20)
+Your hand: Three, Six (value: 9)
+
+Dealer wins.
+
+Score - Player: 5 | Dealer: 7 | Ties: 0
+
+Play again? (y/n)
+
+Dealer shows: Ace
+Your hand: Queen, Ten (value: 20)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Ace, Queen (value: 21)
+Your hand: Queen, Ten (value: 20)
+
+Dealer wins.
+
+Score - Player: 5 | Dealer: 8 | Ties: 0
+
+Play again? (y/n)
+
+Dealer shows: Ten
+Your hand: Four, Five (value: 9)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Ten, Seven (value: 17)
+Your hand: Four, Five (value: 9)
+
+Dealer wins.
+
+Score - Player: 5 | Dealer: 9 | Ties: 0
+
+Play again? (y/n)
+
+Dealer shows: Queen
+Your hand: Jack, Four (value: 14)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Seven, Queen, Five (value: 22)
+Your hand: Jack, Four (value: 14)
+
+You win!
+
+Score - Player: 6 | Dealer: 9 | Ties: 0
+
+Play again? (y/n)
+
+Dealer shows: Eight
+Your hand: Seven, Five (value: 12)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Five, Eight, Four (value: 17)
+Your hand: Seven, Five (value: 12)
+
+Dealer wins.
+
+Score - Player: 6 | Dealer: 10 | Ties: 0
+
+Play again? (y/n)
+
+Dealer shows: Ace
+Your hand: Two, Six (value: 8)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Seven, Ten, Ace, Ace (value: 19)
+Your hand: Two, Six (value: 8)
+
+Dealer wins.
+
+Score - Player: 6 | Dealer: 11 | Ties: 0
+
+Play again? (y/n)
+
+Dealer shows: Queen
+Your hand: Nine, Six (value: 15)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Five, Queen, Two (value: 17)
+Your hand: Nine, Six (value: 15)
+
+Dealer wins.
+
+Score - Player: 6 | Dealer: 12 | Ties: 0
+
+Play again? (y/n)
+
+Dealer shows: Two
+Your hand: Ten, Nine (value: 19)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Ten, Two, Ten (value: 22)
+Your hand: Ten, Nine (value: 19)
+
+You win!
+
+Score - Player: 7 | Dealer: 12 | Ties: 0
+
+Play again? (y/n)
+
+Dealer shows: Ten
+Your hand: King, Nine (value: 19)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Queen, Ten, Six (value: 26)
+Your hand: King, Nine (value: 19)
+
+You win!
+
+Score - Player: 8 | Dealer: 12 | Ties: 0
+
+Play again? (y/n)
+
+Dealer shows: Seven
+Your hand: Nine, Four (value: 13)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Eight, Seven, Eight (value: 23)
+Your hand: Nine, Four (value: 13)
+
+You win!
+
+Score - Player: 9 | Dealer: 12 | Ties: 0
+
+Play again? (y/n)
+
+Dealer shows: King
+Your hand: Three, Three (value: 6)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: King, Eight (value: 18)
+Your hand: Three, Three (value: 6)
+
+Dealer wins.
+
+Score - Player: 9 | Dealer: 13 | Ties: 0
+
+Play again? (y/n)
+
+Dealer shows: Seven
+Your hand: Nine, Nine (value: 18)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Eight, Seven, Six (value: 21)
+Your hand: Nine, Nine (value: 18)
+
+Dealer wins.
+
+Score - Player: 9 | Dealer: 14 | Ties: 0
+
+Play again? (y/n)
+
+Dealer shows: King
+Your hand: Eight, Queen (value: 18)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: King, Eight (value: 18)
+Your hand: Eight, Queen (value: 18)
+
+It's a tie!
+
+Score - Player: 9 | Dealer: 14 | Ties: 1
+
+Play again? (y/n)
+
+Dealer shows: Four
+Your hand: King, Ace (value: 21)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Four, Six, Four, Four (value: 18)
+Your hand: King, Ace (value: 21)
+
+You win!
+
+Score - Player: 10 | Dealer: 14 | Ties: 1
+
+Play again? (y/n)
+
+Dealer shows: Five
+Your hand: Eight, Two (value: 10)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Five, Five, Eight (value: 18)
+Your hand: Eight, Two (value: 10)
+
+Dealer wins.
+
+Score - Player: 10 | Dealer: 15 | Ties: 1
+
+Play again? (y/n)
+
+Dealer shows: Ace
+Your hand: Ace, Queen (value: 21)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Jack, Jack, Ace, Three (value: 24)
+Your hand: Ace, Queen (value: 21)
+
+You win!
+
+Score - Player: 11 | Dealer: 15 | Ties: 1
+
+Play again? (y/n)
+
+Dealer shows: Three
+Your hand: Jack, Four (value: 14)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Five, Three, Ten (value: 18)
+Your hand: Jack, Four (value: 14)
+
+Dealer wins.
+
+Score - Player: 11 | Dealer: 16 | Ties: 1
+
+Play again? (y/n)
+
+Dealer shows: Seven
+Your hand: Three, Ten (value: 13)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Seven, Queen (value: 17)
+Your hand: Three, Ten (value: 13)
+
+Dealer wins.
+
+Score - Player: 11 | Dealer: 17 | Ties: 1
+
+Play again? (y/n)
+
+Dealer shows: Eight
+Your hand: Six, Five (value: 11)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Two, Ace, Eight, Six (value: 17)
+Your hand: Six, Five (value: 11)
+
+Dealer wins.
+
+Score - Player: 11 | Dealer: 18 | Ties: 1
+
+Play again? (y/n)
+
+Dealer shows: Six
+Your hand: Two, Four (value: 6)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Seven, Six, Jack (value: 23)
+Your hand: Two, Four (value: 6)
+
+You win!
+
+Score - Player: 12 | Dealer: 18 | Ties: 1
+
+Play again? (y/n)
+
+Dealer shows: Six
+Your hand: Two, Nine (value: 11)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Two, Six, Ten (value: 18)
+Your hand: Two, Nine (value: 11)
+
+Dealer wins.
+
+Score - Player: 12 | Dealer: 19 | Ties: 1
+
+Play again? (y/n)
+
+Dealer shows: Six
+Your hand: Queen, Seven (value: 17)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Five, Six, Seven (value: 18)
+Your hand: Queen, Seven (value: 17)
+
+Dealer wins.
+
+Score - Player: 12 | Dealer: 20 | Ties: 1
+
+Play again? (y/n)
+
+Dealer shows: Queen
+Your hand: Eight, Five (value: 13)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Five, Queen, Five (value: 20)
+Your hand: Eight, Five (value: 13)
+
+Dealer wins.
+
+Score - Player: 12 | Dealer: 21 | Ties: 1
+
+Play again? (y/n)
+
+Dealer shows: Five
+Your hand: Six, Queen (value: 16)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Queen, Five, Five (value: 20)
+Your hand: Six, Queen (value: 16)
+
+Dealer wins.
+
+Score - Player: 12 | Dealer: 22 | Ties: 1
+
+Play again? (y/n)
+
+Dealer shows: Five
+Your hand: Nine, Two (value: 11)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Ten, Five, Six (value: 21)
+Your hand: Nine, Two (value: 11)
+
+Dealer wins.
+
+Score - Player: 12 | Dealer: 23 | Ties: 1
+
+Play again? (y/n)
+
+Dealer shows: Jack
+Your hand: Two, Seven (value: 9)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Jack, Eight (value: 18)
+Your hand: Two, Seven (value: 9)
+
+Dealer wins.
+
+Score - Player: 12 | Dealer: 24 | Ties: 1
+
+Play again? (y/n)
+
+Dealer shows: Ten
+Your hand: Seven, Queen (value: 17)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Ten, Seven (value: 17)
+Your hand: Seven, Queen (value: 17)
+
+It's a tie!
+
+Score - Player: 12 | Dealer: 24 | Ties: 2
+
+Play again? (y/n)
+
+Dealer shows: Three
+Your hand: Ace, Three (value: 14)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Six, Eight, Three, Three (value: 20)
+Your hand: Ace, Three (value: 14)
+
+Dealer wins.
+
+Score - Player: 12 | Dealer: 25 | Ties: 2
+
+Play again? (y/n)
+
+Dealer shows: Four
+Your hand: Queen, Queen (value: 20)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: King, Four, Ten (value: 24)
+Your hand: Queen, Queen (value: 20)
+
+You win!
+
+Score - Player: 13 | Dealer: 25 | Ties: 2
+
+Play again? (y/n)
+
+Dealer shows: Jack
+Your hand: King, Eight (value: 18)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Ace, Jack, Six (value: 17)
+Your hand: King, Eight (value: 18)
+
+You win!
+
+Score - Player: 14 | Dealer: 25 | Ties: 2
+
+Play again? (y/n)
+
+Dealer shows: Four
+Your hand: Six, Queen (value: 16)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Ten, Four, Four, Two (value: 20)
+Your hand: Six, Queen (value: 16)
+
+Dealer wins.
+
+Score - Player: 14 | Dealer: 26 | Ties: 2
+
+Play again? (y/n)
+
+Dealer shows: King
+Your hand: Jack, Ten (value: 20)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: King, King (value: 20)
+Your hand: Jack, Ten (value: 20)
+
+It's a tie!
+
+Score - Player: 14 | Dealer: 26 | Ties: 3
+
+Play again? (y/n)
+
+Dealer shows: King
+Your hand: Queen, Ten (value: 20)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: King, King (value: 20)
+Your hand: Queen, Ten (value: 20)
+
+It's a tie!
+
+Score - Player: 14 | Dealer: 26 | Ties: 4
+
+Play again? (y/n)
+
+Dealer shows: Nine
+Your hand: Three, Two (value: 5)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Nine, Jack (value: 19)
+Your hand: Three, Two (value: 5)
+
+Dealer wins.
+
+Score - Player: 14 | Dealer: 27 | Ties: 4
+
+Play again? (y/n)
+
+Dealer shows: Six
+Your hand: Jack, Five (value: 15)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: King, Five, Six, Four (value: 25)
+Your hand: Jack, Five (value: 15)
+
+You win!
+
+Score - Player: 15 | Dealer: 27 | Ties: 4
+
+Play again? (y/n)
+
+Dealer shows: Nine
+Your hand: Six, Ten (value: 16)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Nine, King (value: 19)
+Your hand: Six, Ten (value: 16)
+
+Dealer wins.
+
+Score - Player: 15 | Dealer: 28 | Ties: 4
+
+Play again? (y/n)
+
+Dealer shows: Jack
+Your hand: Five, Three (value: 8)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Four, Jack, Four (value: 18)
+Your hand: Five, Three (value: 8)
+
+Dealer wins.
+
+Score - Player: 15 | Dealer: 29 | Ties: 4
+
+Play again? (y/n)
+
+Dealer shows: Three
+Your hand: Three, Six (value: 9)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Ten, Three, Nine (value: 22)
+Your hand: Three, Six (value: 9)
+
+You win!
+
+Score - Player: 16 | Dealer: 29 | Ties: 4
+
+Play again? (y/n)
+
+Dealer shows: Eight
+Your hand: Two, Queen (value: 12)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Eight, Ace (value: 19)
+Your hand: Two, Queen (value: 12)
+
+Dealer wins.
+
+Score - Player: 16 | Dealer: 30 | Ties: 4
+
+Play again? (y/n)
+
+Dealer shows: Queen
+Your hand: Six, Nine (value: 15)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Queen, Ten (value: 20)
+Your hand: Six, Nine (value: 15)
+
+Dealer wins.
+
+Score - Player: 16 | Dealer: 31 | Ties: 4
+
+Play again? (y/n)
+
+Dealer shows: Jack
+Your hand: Five, Ten (value: 15)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Five, Jack, Six (value: 21)
+Your hand: Five, Ten (value: 15)
+
+Dealer wins.
+
+Score - Player: 16 | Dealer: 32 | Ties: 4
+
+Play again? (y/n)
+
+Dealer shows: Seven
+Your hand: Ten, Queen (value: 20)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Seven, King (value: 17)
+Your hand: Ten, Queen (value: 20)
+
+You win!
+
+Score - Player: 17 | Dealer: 32 | Ties: 4
+
+Play again? (y/n)
+
+Dealer shows: Ace
+Your hand: Five, Eight (value: 13)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Ace, Six (value: 17)
+Your hand: Five, Eight (value: 13)
+
+Dealer wins.
+
+Score - Player: 17 | Dealer: 33 | Ties: 4
+
+Play again? (y/n)
+
+Dealer shows: Six
+Your hand: Queen, Queen (value: 20)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Ace, Six, Ten (value: 17)
+Your hand: Queen, Queen (value: 20)
+
+You win!
+
+Score - Player: 18 | Dealer: 33 | Ties: 4
+
+Play again? (y/n)
+
+Dealer shows: Ace
+Your hand: Eight, Nine (value: 17)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Ace, Ten (value: 21)
+Your hand: Eight, Nine (value: 17)
+
+Dealer wins.
+
+Score - Player: 18 | Dealer: 34 | Ties: 4
+
+Play again? (y/n)
+
+Dealer shows: Ten
+Your hand: Three, King (value: 13)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Ten, Jack (value: 20)
+Your hand: Three, King (value: 13)
+
+Dealer wins.
+
+Score - Player: 18 | Dealer: 35 | Ties: 4
+
+Play again? (y/n)
+
+Dealer shows: Jack
+Your hand: Five, King (value: 15)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Jack, Nine (value: 19)
+Your hand: Five, King (value: 15)
+
+Dealer wins.
+
+Score - Player: 18 | Dealer: 36 | Ties: 4
+
+Play again? (y/n)
+
+Dealer shows: Four
+Your hand: Queen, Seven (value: 17)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Six, Five, Four, Six (value: 21)
+Your hand: Queen, Seven (value: 17)
+
+Dealer wins.
+
+Score - Player: 18 | Dealer: 37 | Ties: 4
+
+Play again? (y/n)
+
+Dealer shows: Six
+Your hand: Six, Six (value: 12)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Queen, Six, Ten (value: 26)
+Your hand: Six, Six (value: 12)
+
+You win!
+
+Score - Player: 19 | Dealer: 37 | Ties: 4
+
+Play again? (y/n)
+
+Dealer shows: Two
+Your hand: Queen, Seven (value: 17)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Eight, Two, Queen (value: 20)
+Your hand: Queen, Seven (value: 17)
+
+Dealer wins.
+
+Score - Player: 19 | Dealer: 38 | Ties: 4
+
+Play again? (y/n)
+
+Dealer shows: King
+Your hand: Five, Ace (value: 16)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Jack, King, Four (value: 24)
+Your hand: Five, Ace (value: 16)
+
+You win!
+
+Score - Player: 20 | Dealer: 38 | Ties: 4
+
+Play again? (y/n)
+
+Dealer shows: Four
+Your hand: Six, Jack (value: 16)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Six, Ace, Two, Four, Six (value: 19)
+Your hand: Six, Jack (value: 16)
+
+Dealer wins.
+
+Score - Player: 20 | Dealer: 39 | Ties: 4
+
+Play again? (y/n)
+
+Dealer shows: Five
+Your hand: Eight, Eight (value: 16)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Jack, Five, Three (value: 18)
+Your hand: Eight, Eight (value: 16)
+
+Dealer wins.
+
+Score - Player: 20 | Dealer: 40 | Ties: 4
+
+Play again? (y/n)
+
+Dealer shows: Five
+Your hand: Jack, Queen (value: 20)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Five, Five, Queen (value: 20)
+Your hand: Jack, Queen (value: 20)
+
+It's a tie!
+
+Score - Player: 20 | Dealer: 40 | Ties: 5
+
+Play again? (y/n)
+
+Dealer shows: Queen
+Your hand: Ace, Three (value: 14)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Four, Queen, Four (value: 18)
+Your hand: Ace, Three (value: 14)
+
+Dealer wins.
+
+Score - Player: 20 | Dealer: 41 | Ties: 5
+
+Play again? (y/n)
+
+Dealer shows: Six
+Your hand: Nine, Four (value: 13)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Nine, Six, Queen (value: 25)
+Your hand: Nine, Four (value: 13)
+
+You win!
+
+Score - Player: 21 | Dealer: 41 | Ties: 5
+
+Play again? (y/n)
+
+Dealer shows: Five
+Your hand: Six, Ten (value: 16)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Queen, Eight, Five, Three (value: 26)
+Your hand: Six, Ten (value: 16)
+
+You win!
+
+Score - Player: 22 | Dealer: 41 | Ties: 5
+
+Play again? (y/n)
+
+Dealer shows: Five
+Your hand: Three, Four (value: 7)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Three, Five, Nine (value: 17)
+Your hand: Three, Four (value: 7)
+
+Dealer wins.
+
+Score - Player: 22 | Dealer: 42 | Ties: 5
+
+Play again? (y/n)
+
+Dealer shows: Two
+Your hand: Six, Eight (value: 14)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Five, Eight, Two, Four (value: 19)
+Your hand: Six, Eight (value: 14)
+
+Dealer wins.
+
+Score - Player: 22 | Dealer: 43 | Ties: 5
+
+Play again? (y/n)
+
+Dealer shows: Five
+Your hand: Six, Queen (value: 16)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Nine, Seven, Five, Three (value: 24)
+Your hand: Six, Queen (value: 16)
+
+You win!
+
+Score - Player: 23 | Dealer: 43 | Ties: 5
+
+Play again? (y/n)
+
+Dealer shows: Three
+Your hand: Nine, Eight (value: 17)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Queen, Three, Nine (value: 22)
+Your hand: Nine, Eight (value: 17)
+
+You win!
+
+Score - Player: 24 | Dealer: 43 | Ties: 5
+
+Play again? (y/n)
+
+Dealer shows: Seven
+Your hand: Three, Six (value: 9)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Three, Ace, Seven, Seven (value: 18)
+Your hand: Three, Six (value: 9)
+
+Dealer wins.
+
+Score - Player: 24 | Dealer: 44 | Ties: 5
+
+Play again? (y/n)
+
+Dealer shows: King
+Your hand: Nine, Six (value: 15)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: King, Queen (value: 20)
+Your hand: Nine, Six (value: 15)
+
+Dealer wins.
+
+Score - Player: 24 | Dealer: 45 | Ties: 5
+
+Play again? (y/n)
+
+Dealer shows: Nine
+Your hand: Two, Six (value: 8)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Eight, Nine, Six (value: 23)
+Your hand: Two, Six (value: 8)
+
+You win!
+
+Score - Player: 25 | Dealer: 45 | Ties: 5
+
+Play again? (y/n)
+
+Dealer shows: Six
+Your hand: Six, Four (value: 10)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Ace, Two, Two, Six, Six (value: 17)
+Your hand: Six, Four (value: 10)
+
+Dealer wins.
+
+Score - Player: 25 | Dealer: 46 | Ties: 5
+
+Play again? (y/n)
+
+Dealer shows: Seven
+Your hand: Queen, King (value: 20)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Three, Two, Seven, Six (value: 18)
+Your hand: Queen, King (value: 20)
+
+You win!
+
+Score - Player: 26 | Dealer: 46 | Ties: 5
+
+Play again? (y/n)
+
+Dealer shows: Eight
+Your hand: Two, Nine (value: 11)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Eight, Ace (value: 19)
+Your hand: Two, Nine (value: 11)
+
+Dealer wins.
+
+Score - Player: 26 | Dealer: 47 | Ties: 5
+
+Play again? (y/n)
+
+Dealer shows: Seven
+Your hand: Nine, Three (value: 12)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Seven, King (value: 17)
+Your hand: Nine, Three (value: 12)
+
+Dealer wins.
+
+Score - Player: 26 | Dealer: 48 | Ties: 5
+
+Play again? (y/n)
+
+Dealer shows: Seven
+Your hand: Five, King (value: 15)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Ten, Three, Seven, Four (value: 24)
+Your hand: Five, King (value: 15)
+
+You win!
+
+Score - Player: 27 | Dealer: 48 | Ties: 5
+
+Play again? (y/n)
+
+Dealer shows: Jack
+Your hand: King, Two (value: 12)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Jack, Ace (value: 21)
+Your hand: King, Two (value: 12)
+
+Dealer wins.
+
+Score - Player: 27 | Dealer: 49 | Ties: 5
+
+Play again? (y/n)
+
+Dealer shows: Queen
+Your hand: Ace, Queen (value: 21)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Queen, Ace (value: 21)
+Your hand: Ace, Queen (value: 21)
+
+It's a tie!
+
+Score - Player: 27 | Dealer: 49 | Ties: 6
+
+Play again? (y/n)
+
+Dealer shows: Nine
+Your hand: Queen, Five (value: 15)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Nine, Eight (value: 17)
+Your hand: Queen, Five (value: 15)
+
+Dealer wins.
+
+Score - Player: 27 | Dealer: 50 | Ties: 6
+
+Play again? (y/n)
+
+Dealer shows: Eight
+Your hand: Nine, Jack (value: 19)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Nine, Two, Eight, Six (value: 25)
+Your hand: Nine, Jack (value: 19)
+
+You win!
+
+Score - Player: 28 | Dealer: 50 | Ties: 6
+
+Play again? (y/n)
+
+Dealer shows: Queen
+Your hand: Queen, Three (value: 13)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: King, Queen, Six (value: 26)
+Your hand: Queen, Three (value: 13)
+
+You win!
+
+Score - Player: 29 | Dealer: 50 | Ties: 6
+
+Play again? (y/n)
+
+Dealer shows: Ace
+Your hand: Queen, Seven (value: 17)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Five, Seven, Ace, Five (value: 18)
+Your hand: Queen, Seven (value: 17)
+
+Dealer wins.
+
+Score - Player: 29 | Dealer: 51 | Ties: 6
+
+Play again? (y/n)
+
+Dealer shows: King
+Your hand: Six, Nine (value: 15)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Nine, King, Two (value: 21)
+Your hand: Six, Nine (value: 15)
+
+Dealer wins.
+
+Score - Player: 29 | Dealer: 52 | Ties: 6
+
+Play again? (y/n)
+
+Dealer shows: Nine
+Your hand: King, Seven (value: 17)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Five, Nine, Seven (value: 21)
+Your hand: King, Seven (value: 17)
+
+Dealer wins.
+
+Score - Player: 29 | Dealer: 53 | Ties: 6
+
+Play again? (y/n)
+
+Dealer shows: Three
+Your hand: Jack, Ace (value: 21)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Seven, Eight, Three, Five (value: 23)
+Your hand: Jack, Ace (value: 21)
+
+You win!
+
+Score - Player: 30 | Dealer: 53 | Ties: 6
+
+Play again? (y/n)
+
+Dealer shows: Five
+Your hand: Jack, Queen (value: 20)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Four, Five, Ten (value: 19)
+Your hand: Jack, Queen (value: 20)
+
+You win!
+
+Score - Player: 31 | Dealer: 53 | Ties: 6
+
+Play again? (y/n)
+
+Dealer shows: Seven
+Your hand: Nine, Two (value: 11)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Six, Seven, Eight (value: 21)
+Your hand: Nine, Two (value: 11)
+
+Dealer wins.
+
+Score - Player: 31 | Dealer: 54 | Ties: 6
+
+Play again? (y/n)
+
+Dealer shows: Two
+Your hand: Queen, Two (value: 12)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Two, Eight, Two, Five (value: 17)
+Your hand: Queen, Two (value: 12)
+
+Dealer wins.
+
+Score - Player: 31 | Dealer: 55 | Ties: 6
+
+Play again? (y/n)
+
+Dealer shows: Three
+Your hand: Four, Three (value: 7)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: King, Three, Seven (value: 20)
+Your hand: Four, Three (value: 7)
+
+Dealer wins.
+
+Score - Player: 31 | Dealer: 56 | Ties: 6
+
+Play again? (y/n)
+
+Dealer shows: King
+Your hand: Four, Four (value: 8)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: King, Jack (value: 20)
+Your hand: Four, Four (value: 8)
+
+Dealer wins.
+
+Score - Player: 31 | Dealer: 57 | Ties: 6
+
+Play again? (y/n)
+
+Dealer shows: Three
+Your hand: Jack, Eight (value: 18)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Jack, Three, Ten (value: 23)
+Your hand: Jack, Eight (value: 18)
+
+You win!
+
+Score - Player: 32 | Dealer: 57 | Ties: 6
+
+Play again? (y/n)
+
+Dealer shows: King
+Your hand: Jack, Queen (value: 20)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Three, King, Six (value: 19)
+Your hand: Jack, Queen (value: 20)
+
+You win!
+
+Score - Player: 33 | Dealer: 57 | Ties: 6
+
+Play again? (y/n)
+
+Dealer shows: Eight
+Your hand: Six, Three (value: 9)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Five, Eight, Seven (value: 20)
+Your hand: Six, Three (value: 9)
+
+Dealer wins.
+
+Score - Player: 33 | Dealer: 58 | Ties: 6
+
+Play again? (y/n)
+
+Dealer shows: Nine
+Your hand: Eight, Eight (value: 16)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Nine, Jack (value: 19)
+Your hand: Eight, Eight (value: 16)
+
+Dealer wins.
+
+Score - Player: 33 | Dealer: 59 | Ties: 6
+
+Play again? (y/n)
+
+Dealer shows: Two
+Your hand: Six, Two (value: 8)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Eight, Two, King (value: 20)
+Your hand: Six, Two (value: 8)
+
+Dealer wins.
+
+Score - Player: 33 | Dealer: 60 | Ties: 6
+
+Play again? (y/n)
+
+Dealer shows: Ten
+Your hand: Two, King (value: 12)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Ten, King (value: 20)
+Your hand: Two, King (value: 12)
+
+Dealer wins.
+
+Score - Player: 33 | Dealer: 61 | Ties: 6
+
+Play again? (y/n)
+
+Dealer shows: Two
+Your hand: Ten, Jack (value: 20)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Queen, Two, Two, Queen (value: 24)
+Your hand: Ten, Jack (value: 20)
+
+You win!
+
+Score - Player: 34 | Dealer: 61 | Ties: 6
+
+Play again? (y/n)
+
+Dealer shows: Queen
+Your hand: Queen, Jack (value: 20)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Queen, Queen (value: 20)
+Your hand: Queen, Jack (value: 20)
+
+It's a tie!
+
+Score - Player: 34 | Dealer: 61 | Ties: 7
+
+Play again? (y/n)
+
+Dealer shows: Ace
+Your hand: Two, King (value: 12)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Three, Three, Ace, Two (value: 19)
+Your hand: Two, King (value: 12)
+
+Dealer wins.
+
+Score - Player: 34 | Dealer: 62 | Ties: 7
+
+Play again? (y/n)
+
+Dealer shows: Five
+Your hand: Queen, Two (value: 12)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Eight, Ace, Five, Nine (value: 23)
+Your hand: Queen, Two (value: 12)
+
+You win!
+
+Score - Player: 35 | Dealer: 62 | Ties: 7
+
+Play again? (y/n)
+
+Dealer shows: Ten
+Your hand: Six, Four (value: 10)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Ten, Nine (value: 19)
+Your hand: Six, Four (value: 10)
+
+Dealer wins.
+
+Score - Player: 35 | Dealer: 63 | Ties: 7
+
+Play again? (y/n)
+
+Dealer shows: Queen
+Your hand: Eight, Jack (value: 18)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Queen, Queen (value: 20)
+Your hand: Eight, Jack (value: 18)
+
+Dealer wins.
+
+Score - Player: 35 | Dealer: 64 | Ties: 7
+
+Play again? (y/n)
+
+Dealer shows: Nine
+Your hand: Eight, Two (value: 10)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Nine, Ten (value: 19)
+Your hand: Eight, Two (value: 10)
+
+Dealer wins.
+
+Score - Player: 35 | Dealer: 65 | Ties: 7
+
+Play again? (y/n)
+
+Dealer shows: Six
+Your hand: Nine, Ace (value: 20)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: King, Six, Seven (value: 23)
+Your hand: Nine, Ace (value: 20)
+
+You win!
+
+Score - Player: 36 | Dealer: 65 | Ties: 7
+
+Play again? (y/n)
+
+Dealer shows: Two
+Your hand: Ten, King (value: 20)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Five, Queen, Two, Ace (value: 18)
+Your hand: Ten, King (value: 20)
+
+You win!
+
+Score - Player: 37 | Dealer: 65 | Ties: 7
+
+Play again? (y/n)
+
+Dealer shows: Ace
+Your hand: Six, Ace (value: 17)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Ace, Jack (value: 21)
+Your hand: Six, Ace (value: 17)
+
+Dealer wins.
+
+Score - Player: 37 | Dealer: 66 | Ties: 7
+
+Play again? (y/n)
+
+Dealer shows: Nine
+Your hand: Three, Six (value: 9)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Jack, Nine, Five (value: 24)
+Your hand: Three, Six (value: 9)
+
+You win!
+
+Score - Player: 38 | Dealer: 66 | Ties: 7
+
+Play again? (y/n)
+
+Dealer shows: Six
+Your hand: King, Two (value: 12)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Six, Ace (value: 17)
+Your hand: King, Two (value: 12)
+
+Dealer wins.
+
+Score - Player: 38 | Dealer: 67 | Ties: 7
+
+Play again? (y/n)
+
+Dealer shows: Six
+Your hand: Two, Jack (value: 12)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Queen, Three, Six, Two (value: 21)
+Your hand: Two, Jack (value: 12)
+
+Dealer wins.
+
+Score - Player: 38 | Dealer: 68 | Ties: 7
+
+Play again? (y/n)
+
+Dealer shows: Ten
+Your hand: Ten, Five (value: 15)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Ten, Ten (value: 20)
+Your hand: Ten, Five (value: 15)
+
+Dealer wins.
+
+Score - Player: 38 | Dealer: 69 | Ties: 7
+
+Play again? (y/n)
+
+Dealer shows: Seven
+Your hand: Seven, Nine (value: 16)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: King, Ace, Seven, Eight (value: 26)
+Your hand: Seven, Nine (value: 16)
+
+You win!
+
+Score - Player: 39 | Dealer: 69 | Ties: 7
+
+Play again? (y/n)
+
+Dealer shows: Ace
+Your hand: Five, Seven (value: 12)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Two, Ace, Four (value: 17)
+Your hand: Five, Seven (value: 12)
+
+Dealer wins.
+
+Score - Player: 39 | Dealer: 70 | Ties: 7
+
+Play again? (y/n)
+
+Dealer shows: Nine
+Your hand: Ace, Ace (value: 12)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Nine, Queen (value: 19)
+Your hand: Ace, Ace (value: 12)
+
+Dealer wins.
+
+Score - Player: 39 | Dealer: 71 | Ties: 7
+
+Play again? (y/n)
+
+Dealer shows: Ace
+Your hand: Queen, Five (value: 15)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Ace, Ten (value: 21)
+Your hand: Queen, Five (value: 15)
+
+Dealer wins.
+
+Score - Player: 39 | Dealer: 72 | Ties: 7
+
+Play again? (y/n)
+
+Dealer shows: Queen
+Your hand: Three, Ace (value: 14)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Queen, King (value: 20)
+Your hand: Three, Ace (value: 14)
+
+Dealer wins.
+
+Score - Player: 39 | Dealer: 73 | Ties: 7
+
+Play again? (y/n)
+
+Dealer shows: Nine
+Your hand: Ten, Seven (value: 17)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Ace, Nine, Seven (value: 17)
+Your hand: Ten, Seven (value: 17)
+
+It's a tie!
+
+Score - Player: 39 | Dealer: 73 | Ties: 8
+
+Play again? (y/n)
+
+Dealer shows: King
+Your hand: Six, Ten (value: 16)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: King, Nine (value: 19)
+Your hand: Six, Ten (value: 16)
+
+Dealer wins.
+
+Score - Player: 39 | Dealer: 74 | Ties: 8
+
+Play again? (y/n)
+
+Dealer shows: Queen
+Your hand: Six, Seven (value: 13)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Queen, Eight (value: 18)
+Your hand: Six, Seven (value: 13)
+
+Dealer wins.
+
+Score - Player: 39 | Dealer: 75 | Ties: 8
+
+Play again? (y/n)
+
+Dealer shows: Queen
+Your hand: Eight, Seven (value: 15)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Ten, Queen, Four (value: 24)
+Your hand: Eight, Seven (value: 15)
+
+You win!
+
+Score - Player: 40 | Dealer: 75 | Ties: 8
+
+Play again? (y/n)
+
+Dealer shows: Seven
+Your hand: King, Five (value: 15)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Eight, Ace, Three, Seven, Four (value: 23)
+Your hand: King, Five (value: 15)
+
+You win!
+
+Score - Player: 41 | Dealer: 75 | Ties: 8
+
+Play again? (y/n)
+
+Dealer shows: Five
+Your hand: Three, Five (value: 8)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Four, Five, Queen (value: 19)
+Your hand: Three, Five (value: 8)
+
+Dealer wins.
+
+Score - Player: 41 | Dealer: 76 | Ties: 8
+
+Play again? (y/n)
+
+Dealer shows: Queen
+Your hand: Three, King (value: 13)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Queen, King (value: 20)
+Your hand: Three, King (value: 13)
+
+Dealer wins.
+
+Score - Player: 41 | Dealer: 77 | Ties: 8
+
+Play again? (y/n)
+
+Dealer shows: Eight
+Your hand: Four, Four (value: 8)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Eight, Queen (value: 18)
+Your hand: Four, Four (value: 8)
+
+Dealer wins.
+
+Score - Player: 41 | Dealer: 78 | Ties: 8
+
+Play again? (y/n)
+
+Dealer shows: Ace
+Your hand: Ten, Three (value: 13)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Ten, Seven, Ace, Four (value: 22)
+Your hand: Ten, Three (value: 13)
+
+You win!
+
+Score - Player: 42 | Dealer: 78 | Ties: 8
+
+Play again? (y/n)
+
+Dealer shows: Ten
+Your hand: Ace, Ace (value: 12)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Ten, Ten (value: 20)
+Your hand: Ace, Ace (value: 12)
+
+Dealer wins.
+
+Score - Player: 42 | Dealer: 79 | Ties: 8
+
+Play again? (y/n)
+
+Dealer shows: Four
+Your hand: Five, Two (value: 7)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Four, King, Ace, Four, Ace (value: 20)
+Your hand: Five, Two (value: 7)
+
+Dealer wins.
+
+Score - Player: 42 | Dealer: 80 | Ties: 8
+
+Play again? (y/n)
+
+Dealer shows: Five
+Your hand: Queen, Two (value: 12)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: King, Five, Seven (value: 22)
+Your hand: Queen, Two (value: 12)
+
+You win!
+
+Score - Player: 43 | Dealer: 80 | Ties: 8
+
+Play again? (y/n)
+
+Dealer shows: Jack
+Your hand: Four, Six (value: 10)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Jack, Seven (value: 17)
+Your hand: Four, Six (value: 10)
+
+Dealer wins.
+
+Score - Player: 43 | Dealer: 81 | Ties: 8
+
+Play again? (y/n)
+
+Dealer shows: Four
+Your hand: Seven, Three (value: 10)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Seven, Four, Eight (value: 19)
+Your hand: Seven, Three (value: 10)
+
+Dealer wins.
+
+Score - Player: 43 | Dealer: 82 | Ties: 8
+
+Play again? (y/n)
+
+Dealer shows: Ace
+Your hand: Nine, Three (value: 12)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Ace, Nine (value: 20)
+Your hand: Nine, Three (value: 12)
+
+Dealer wins.
+
+Score - Player: 43 | Dealer: 83 | Ties: 8
+
+Play again? (y/n)
+
+Dealer shows: Four
+Your hand: Ten, Jack (value: 20)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Ace, Four, Two (value: 17)
+Your hand: Ten, Jack (value: 20)
+
+You win!
+
+Score - Player: 44 | Dealer: 83 | Ties: 8
+
+Play again? (y/n)
+
+Dealer shows: Nine
+Your hand: Three, Six (value: 9)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Nine, Ace (value: 20)
+Your hand: Three, Six (value: 9)
+
+Dealer wins.
+
+Score - Player: 44 | Dealer: 84 | Ties: 8
+
+Play again? (y/n)
+
+Dealer shows: Three
+Your hand: Three, Nine (value: 12)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Ten, Three, King (value: 23)
+Your hand: Three, Nine (value: 12)
+
+You win!
+
+Score - Player: 45 | Dealer: 84 | Ties: 8
+
+Play again? (y/n)
+
+Dealer shows: Four
+Your hand: Six, Jack (value: 16)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Five, Five, Four, Three (value: 17)
+Your hand: Six, Jack (value: 16)
+
+Dealer wins.
+
+Score - Player: 45 | Dealer: 85 | Ties: 8
+
+Play again? (y/n)
+
+Dealer shows: Three
+Your hand: Four, Seven (value: 11)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Nine, Three, Queen (value: 22)
+Your hand: Four, Seven (value: 11)
+
+You win!
+
+Score - Player: 46 | Dealer: 85 | Ties: 8
+
+Play again? (y/n)
+
+Dealer shows: Six
+Your hand: Jack, Five (value: 15)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Jack, Six, Ten (value: 26)
+Your hand: Jack, Five (value: 15)
+
+You win!
+
+Score - Player: 47 | Dealer: 85 | Ties: 8
+
+Play again? (y/n)
+
+Dealer shows: Seven
+Your hand: Ten, Jack (value: 20)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Nine, Seven, Eight (value: 24)
+Your hand: Ten, Jack (value: 20)
+
+You win!
+
+Score - Player: 48 | Dealer: 85 | Ties: 8
+
+Play again? (y/n)
+
+Dealer shows: Ace
+Your hand: Five, Six (value: 11)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Ace, Six (value: 17)
+Your hand: Five, Six (value: 11)
+
+Dealer wins.
+
+Score - Player: 48 | Dealer: 86 | Ties: 8
+
+Play again? (y/n)
+
+Dealer shows: Jack
+Your hand: Six, Two (value: 8)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Jack, Ace (value: 21)
+Your hand: Six, Two (value: 8)
+
+Dealer wins.
+
+Score - Player: 48 | Dealer: 87 | Ties: 8
+
+Play again? (y/n)
+
+Dealer shows: Seven
+Your hand: Six, Jack (value: 16)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Jack, Seven, Five (value: 22)
+Your hand: Six, Jack (value: 16)
+
+You win!
+
+Score - Player: 49 | Dealer: 87 | Ties: 8
+
+Play again? (y/n)
+
+Dealer shows: Queen
+Your hand: Five, Seven (value: 12)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Eight, Queen, Six (value: 24)
+Your hand: Five, Seven (value: 12)
+
+You win!
+
+Score - Player: 50 | Dealer: 87 | Ties: 8
+
+Play again? (y/n)
+
+Dealer shows: Six
+Your hand: Four, Six (value: 10)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Eight, Two, Six, Five (value: 21)
+Your hand: Four, Six (value: 10)
+
+Dealer wins.
+
+Score - Player: 50 | Dealer: 88 | Ties: 8
+
+Play again? (y/n)
+
+Dealer shows: Eight
+Your hand: Three, Ten (value: 13)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Nine, Eight, Four (value: 21)
+Your hand: Three, Ten (value: 13)
+
+Dealer wins.
+
+Score - Player: 50 | Dealer: 89 | Ties: 8
+
+Play again? (y/n)
+
+Dealer shows: King
+Your hand: Queen, King (value: 20)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: King, Four, King, Two (value: 26)
+Your hand: Queen, King (value: 20)
+
+You win!
+
+Score - Player: 51 | Dealer: 89 | Ties: 8
+
+Play again? (y/n)
+
+Dealer shows: Jack
+Your hand: Four, Eight (value: 12)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Eight, Three, Jack, Two (value: 23)
+Your hand: Four, Eight (value: 12)
+
+You win!
+
+Score - Player: 52 | Dealer: 89 | Ties: 8
+
+Play again? (y/n)
+
+Dealer shows: Five
+Your hand: Two, Eight (value: 10)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: King, Five, Two (value: 17)
+Your hand: Two, Eight (value: 10)
+
+Dealer wins.
+
+Score - Player: 52 | Dealer: 90 | Ties: 8
+
+Play again? (y/n)
+
+Dealer shows: Ten
+Your hand: Seven, Three (value: 10)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Seven, Ace, Ten, Four (value: 22)
+Your hand: Seven, Three (value: 10)
+
+You win!
+
+Score - Player: 53 | Dealer: 90 | Ties: 8
+
+Play again? (y/n)
+
+Dealer shows: Ace
+Your hand: Jack, Ace (value: 21)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Five, Ten, Ace, Ace, Ace (value: 18)
+Your hand: Jack, Ace (value: 21)
+
+You win!
+
+Score - Player: 54 | Dealer: 90 | Ties: 8
+
+Play again? (y/n)
+
+Dealer shows: Jack
+Your hand: Eight, Eight (value: 16)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Eight, Jack, Six (value: 24)
+Your hand: Eight, Eight (value: 16)
+
+You win!
+
+Score - Player: 55 | Dealer: 90 | Ties: 8
+
+Play again? (y/n)
+
+Dealer shows: King
+Your hand: Three, Queen (value: 13)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Six, Two, King, Two (value: 20)
+Your hand: Three, Queen (value: 13)
+
+Dealer wins.
+
+Score - Player: 55 | Dealer: 91 | Ties: 8
+
+Play again? (y/n)
+
+Dealer shows: Nine
+Your hand: Queen, Seven (value: 17)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Nine, Eight (value: 17)
+Your hand: Queen, Seven (value: 17)
+
+It's a tie!
+
+Score - Player: 55 | Dealer: 91 | Ties: 9
+
+Play again? (y/n)
+
+Dealer shows: King
+Your hand: Six, Seven (value: 13)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Three, Three, King, Three (value: 19)
+Your hand: Six, Seven (value: 13)
+
+Dealer wins.
+
+Score - Player: 55 | Dealer: 92 | Ties: 9
+
+Play again? (y/n)
+
+Dealer shows: Nine
+Your hand: Three, Seven (value: 10)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Two, Nine, Seven (value: 18)
+Your hand: Three, Seven (value: 10)
+
+Dealer wins.
+
+Score - Player: 55 | Dealer: 93 | Ties: 9
+
+Play again? (y/n)
+
+Dealer shows: King
+Your hand: King, Jack (value: 20)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: King, Ten (value: 20)
+Your hand: King, Jack (value: 20)
+
+It's a tie!
+
+Score - Player: 55 | Dealer: 93 | Ties: 10
+
+Play again? (y/n)
+
+Dealer shows: Nine
+Your hand: Three, King (value: 13)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Nine, Jack (value: 19)
+Your hand: Three, King (value: 13)
+
+Dealer wins.
+
+Score - Player: 55 | Dealer: 94 | Ties: 10
+
+Play again? (y/n)
+
+Dealer shows: Six
+Your hand: Four, Ten (value: 14)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Jack, Six, Queen (value: 26)
+Your hand: Four, Ten (value: 14)
+
+You win!
+
+Score - Player: 56 | Dealer: 94 | Ties: 10
+
+Play again? (y/n)
+
+Dealer shows: Six
+Your hand: Queen, Four (value: 14)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Jack, Ace, Six, Nine (value: 26)
+Your hand: Queen, Four (value: 14)
+
+You win!
+
+Score - Player: 57 | Dealer: 94 | Ties: 10
+
+Play again? (y/n)
+
+Dealer shows: Jack
+Your hand: Ten, Queen (value: 20)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Jack, Queen (value: 20)
+Your hand: Ten, Queen (value: 20)
+
+It's a tie!
+
+Score - Player: 57 | Dealer: 94 | Ties: 11
+
+Play again? (y/n)
+
+Dealer shows: Nine
+Your hand: Jack, Nine (value: 19)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Queen, Nine, Six (value: 25)
+Your hand: Jack, Nine (value: 19)
+
+You win!
+
+Score - Player: 58 | Dealer: 94 | Ties: 11
+
+Play again? (y/n)
+
+Dealer shows: Six
+Your hand: Nine, Three (value: 12)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Queen, Three, Six, Seven (value: 26)
+Your hand: Nine, Three (value: 12)
+
+You win!
+
+Score - Player: 59 | Dealer: 94 | Ties: 11
+
+Play again? (y/n)
+
+Dealer shows: Four
+Your hand: Four, Five (value: 9)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Jack, Jack, Four, Ace (value: 25)
+Your hand: Four, Five (value: 9)
+
+You win!
+
+Score - Player: 60 | Dealer: 94 | Ties: 11
+
+Play again? (y/n)
+
+Dealer shows: Ten
+Your hand: Two, Ace (value: 13)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Ten, Queen (value: 20)
+Your hand: Two, Ace (value: 13)
+
+Dealer wins.
+
+Score - Player: 60 | Dealer: 95 | Ties: 11
+
+Play again? (y/n)
+
+Dealer shows: Jack
+Your hand: Six, Three (value: 9)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Ten, Jack, Three (value: 23)
+Your hand: Six, Three (value: 9)
+
+You win!
+
+Score - Player: 61 | Dealer: 95 | Ties: 11
+
+Play again? (y/n)
+
+Dealer shows: Ten
+Your hand: Five, Five (value: 10)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Ten, Seven (value: 17)
+Your hand: Five, Five (value: 10)
+
+Dealer wins.
+
+Score - Player: 61 | Dealer: 96 | Ties: 11
+
+Play again? (y/n)
+
+Dealer shows: Queen
+Your hand: Five, Three (value: 8)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Queen, Nine (value: 19)
+Your hand: Five, Three (value: 8)
+
+Dealer wins.
+
+Score - Player: 61 | Dealer: 97 | Ties: 11
+
+Play again? (y/n)
+
+Dealer shows: Nine
+Your hand: Four, Four (value: 8)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Nine, Ace (value: 20)
+Your hand: Four, Four (value: 8)
+
+Dealer wins.
+
+Score - Player: 61 | Dealer: 98 | Ties: 11
+
+Play again? (y/n)
+
+Dealer shows: Two
+Your hand: King, Six (value: 16)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Seven, Two, Eight (value: 17)
+Your hand: King, Six (value: 16)
+
+Dealer wins.
+
+Score - Player: 61 | Dealer: 99 | Ties: 11
+
+Play again? (y/n)
+
+Dealer shows: Three
+Your hand: Ace, Four (value: 15)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Ten, Three, King (value: 23)
+Your hand: Ace, Four (value: 15)
+
+You win!
+
+Score - Player: 62 | Dealer: 99 | Ties: 11
+
+Play again? (y/n)
+
+Dealer shows: Two
+Your hand: Eight, Four (value: 12)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Ten, Ace, Two, Nine (value: 22)
+Your hand: Eight, Four (value: 12)
+
+You win!
+
+Score - Player: 63 | Dealer: 99 | Ties: 11
+
+Play again? (y/n)
+
+Dealer shows: Three
+Your hand: Eight, Two (value: 10)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Three, Six, Three, Five (value: 17)
+Your hand: Eight, Two (value: 10)
+
+Dealer wins.
+
+Score - Player: 63 | Dealer: 100 | Ties: 11
+
+Play again? (y/n)
+
+Dealer shows: Five
+Your hand: King, King (value: 20)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Three, Six, Five, Four (value: 18)
+Your hand: King, King (value: 20)
+
+You win!
+
+Score - Player: 64 | Dealer: 100 | Ties: 11
+
+Play again? (y/n)
+
+Dealer shows: Seven
+Your hand: Ace, Two (value: 13)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Queen, Seven, Seven (value: 24)
+Your hand: Ace, Two (value: 13)
+
+You win!
+
+Score - Player: 65 | Dealer: 100 | Ties: 11
+
+Play again? (y/n)
+
+Dealer shows: Seven
+Your hand: Jack, Jack (value: 20)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Seven, Jack (value: 17)
+Your hand: Jack, Jack (value: 20)
+
+You win!
+
+Score - Player: 66 | Dealer: 100 | Ties: 11
+
+Play again? (y/n)
+
+Dealer shows: King
+Your hand: Two, Two (value: 4)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: King, Seven (value: 17)
+Your hand: Two, Two (value: 4)
+
+Dealer wins.
+
+Score - Player: 66 | Dealer: 101 | Ties: 11
+
+Play again? (y/n)
+
+Dealer shows: Queen
+Your hand: Six, Eight (value: 14)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: King, Queen, Six (value: 26)
+Your hand: Six, Eight (value: 14)
+
+You win!
+
+Score - Player: 67 | Dealer: 101 | Ties: 11
+
+Play again? (y/n)
+
+Dealer shows: Nine
+Your hand: King, King (value: 20)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Eight, Nine, Five (value: 22)
+Your hand: King, King (value: 20)
+
+You win!
+
+Score - Player: 68 | Dealer: 101 | Ties: 11
+
+Play again? (y/n)
+
+Dealer shows: Two
+Your hand: Nine, Five (value: 14)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Jack, Two, King (value: 22)
+Your hand: Nine, Five (value: 14)
+
+You win!
+
+Score - Player: 69 | Dealer: 101 | Ties: 11
+
+Play again? (y/n)
+
+Dealer shows: Two
+Your hand: Queen, Three (value: 13)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Nine, Two, Jack (value: 21)
+Your hand: Queen, Three (value: 13)
+
+Dealer wins.
+
+Score - Player: 69 | Dealer: 102 | Ties: 11
+
+Play again? (y/n)
+
+Dealer shows: Ace
+Your hand: Eight, Three (value: 11)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Ace, Six (value: 17)
+Your hand: Eight, Three (value: 11)
+
+Dealer wins.
+
+Score - Player: 69 | Dealer: 103 | Ties: 11
+
+Play again? (y/n)
+
+Dealer shows: Ten
+Your hand: Two, Seven (value: 9)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Ten, Ten, Five (value: 25)
+Your hand: Two, Seven (value: 9)
+
+You win!
+
+Score - Player: 70 | Dealer: 103 | Ties: 11
+
+Play again? (y/n)
+
+Dealer shows: Seven
+Your hand: Queen, Three (value: 13)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Seven, King (value: 17)
+Your hand: Queen, Three (value: 13)
+
+Dealer wins.
+
+Score - Player: 70 | Dealer: 104 | Ties: 11
+
+Play again? (y/n)
+
+Dealer shows: Ten
+Your hand: Eight, Two (value: 10)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Ten, Nine (value: 19)
+Your hand: Eight, Two (value: 10)
+
+Dealer wins.
+
+Score - Player: 70 | Dealer: 105 | Ties: 11
+
+Play again? (y/n)
+
+Dealer shows: King
+Your hand: Ten, Jack (value: 20)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: King, Queen (value: 20)
+Your hand: Ten, Jack (value: 20)
+
+It's a tie!
+
+Score - Player: 70 | Dealer: 105 | Ties: 12
+
+Play again? (y/n)
+
+Dealer shows: Ace
+Your hand: Seven, Four (value: 11)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Five, Queen, Ace, Five (value: 21)
+Your hand: Seven, Four (value: 11)
+
+Dealer wins.
+
+Score - Player: 70 | Dealer: 106 | Ties: 12
+
+Play again? (y/n)
+
+Dealer shows: Seven
+Your hand: Six, Ten (value: 16)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Four, Seven, Seven, Two (value: 20)
+Your hand: Six, Ten (value: 16)
+
+Dealer wins.
+
+Score - Player: 70 | Dealer: 107 | Ties: 12
+
+Play again? (y/n)
+
+Dealer shows: Nine
+Your hand: Four, Nine (value: 13)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Nine, Ace (value: 20)
+Your hand: Four, Nine (value: 13)
+
+Dealer wins.
+
+Score - Player: 70 | Dealer: 108 | Ties: 12
+
+Play again? (y/n)
+
+Dealer shows: Queen
+Your hand: Two, Queen (value: 12)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Queen, King (value: 20)
+Your hand: Two, Queen (value: 12)
+
+Dealer wins.
+
+Score - Player: 70 | Dealer: 109 | Ties: 12
+
+Play again? (y/n)
+
+Dealer shows: Eight
+Your hand: Six, Five (value: 11)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Eight, Ten (value: 18)
+Your hand: Six, Five (value: 11)
+
+Dealer wins.
+
+Score - Player: 70 | Dealer: 110 | Ties: 12
+
+Play again? (y/n)
+
+Dealer shows: Two
+Your hand: Jack, Jack (value: 20)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Queen, Four, Three, Two, Five (value: 24)
+Your hand: Jack, Jack (value: 20)
+
+You win!
+
+Score - Player: 71 | Dealer: 110 | Ties: 12
+
+Play again? (y/n)
+
+Dealer shows: King
+Your hand: Queen, Jack (value: 20)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: King, Eight (value: 18)
+Your hand: Queen, Jack (value: 20)
+
+You win!
+
+Score - Player: 72 | Dealer: 110 | Ties: 12
+
+Play again? (y/n)
+
+Dealer shows: Four
+Your hand: Queen, Queen (value: 20)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Four, Ace, Six, Four, Three (value: 18)
+Your hand: Queen, Queen (value: 20)
+
+You win!
+
+Score - Player: 73 | Dealer: 110 | Ties: 12
+
+Play again? (y/n)
+
+Dealer shows: Ten
+Your hand: Eight, Nine (value: 17)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Queen, Ten, Three (value: 23)
+Your hand: Eight, Nine (value: 17)
+
+You win!
+
+Score - Player: 74 | Dealer: 110 | Ties: 12
+
+Play again? (y/n)
+
+Dealer shows: Six
+Your hand: Two, King (value: 12)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Queen, Six, Nine (value: 25)
+Your hand: Two, King (value: 12)
+
+You win!
+
+Score - Player: 75 | Dealer: 110 | Ties: 12
+
+Play again? (y/n)
+
+Dealer shows: Ace
+Your hand: King, Seven (value: 17)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Six, Ace, Two (value: 19)
+Your hand: King, Seven (value: 17)
+
+Dealer wins.
+
+Score - Player: 75 | Dealer: 111 | Ties: 12
+
+Play again? (y/n)
+
+Dealer shows: Eight
+Your hand: Ace, Ten (value: 21)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Eight, Ace (value: 19)
+Your hand: Ace, Ten (value: 21)
+
+You win!
+
+Score - Player: 76 | Dealer: 111 | Ties: 12
+
+Play again? (y/n)
+
+Dealer shows: Two
+Your hand: Eight, Two (value: 10)
+Hit or Stand? (h/s)
+
+Dealer's turn...
+Dealer's hand: Three, Ace, Two, Two (value: 18)
+Your hand: Eight, Two (value: 10)
+
+Dealer wins.
+
+Score - Player: 76 | Dealer: 112 | Ties: 12
+
+Play again? (y/n)
+
+Dealer shows: Four
+Your hand: Seven, Nine (value: 16)
+Hit or Stand? (h/s)
+Please enter 'h' or 's'
+Your hand: Seven, Nine (value: 16)
+Hit or Stand? (h/s)
+Please enter 'h' or 's'
+Your hand: Seven, Nine (value: 16)
+Hit or Stand? (h/s)
